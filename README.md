@@ -1,6 +1,6 @@
 # Student Performance Analytics & Prediction
 
-An end-to-end Data Science portfolio project using the UCI Student Performance dataset.
+End-to-end Student Performance Prediction and Analytics using Python, Scikit-learn and Streamlit.
 
 ## Features
 - Dataset loading and cleaning
@@ -52,4 +52,10 @@ Computer Science and Engineering Student
 
 - GitHub: https://github.com/Anan-J24
 - Project Repository: https://github.com/Anan-J24/Student-Performance-Analytics
+
+<img width="1878" height="890" alt="image" src="https://github.com/user-attachments/assets/0874812f-8c7a-4543-aaca-55bf0e30d0c8" />
+<img width="1804" height="843" alt="image" src="https://github.com/user-attachments/assets/97d088ce-10db-4b97-adb4-dca79ef3a598" />
+<img width="1769" height="842" alt="image" src="https://github.com/user-attachments/assets/6ef06078-9548-43fb-a1c1-bd60d2ca06f6" />
+<img width="1833" height="900" alt="image" src="https://github.com/user-attachments/assets/b36be54f-76c8-4647-be0e-5f2ede57c34c" />
+<img width="1771" height="585" alt="image" src="https://github.com/user-attachments/assets/9376d3c0-5bed-48af-9944-6cff69053352" />
 
