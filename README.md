@@ -46,7 +46,6 @@ The first run downloads the dataset and generates `data/`, `models/`, and `repor
 This is an educational portfolio project. A model trained on historical student records can reflect dataset-specific patterns and bias. Predictions are uncertain and should not be used as the sole basis for decisions about individual students.
 
 ## Author
-## Author
 
 **Ananthika**  
 Computer Science and Engineering Student
