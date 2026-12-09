@@ -1,0 +1,15 @@
+{
+  "rows": 649,
+  "features": 32,
+  "training_rows": 519,
+  "testing_rows": 130,
+  "best_model": "Logistic Regression",
+  "best_model_metrics": {
+    "Model": "Logistic Regression",
+    "Accuracy": 0.8769230769230769,
+    "Precision": 0.9519230769230769,
+    "Recall": 0.9,
+    "F1 Score": 0.9252336448598131,
+    "ROC AUC": 0.920909090909091
+  }
+}
